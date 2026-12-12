@@ -408,7 +408,7 @@ public class AnalyzeHeadless implements GhidraLaunchable {
 							depth = Integer.parseInt(arg);
 						}
 						catch (NumberFormatException e) {
-							throw new InvalidInputException("Invalid recursion depth: " + depth);
+							throw new InvalidInputException("Invalid recursion depth: " + arg);
 						}
 						++argi;
 					}
